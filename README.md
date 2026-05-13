@@ -1,5 +1,4 @@
 # RNA-seq-Differential-Expression-Analysis
-# RNA-seq Differential Expression Analysis
 
 This project demonstrates a basic RNA-seq differential gene expression workflow using publicly available breast cancer datasets.
 
